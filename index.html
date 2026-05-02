@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+</head>
+<body style="text-align:center; margin-top:100px; font-family:sans-serif;">
+
+<h2>Podaj hasło</h2>
+
+<input type="password" id="pass">
+<button onclick="check()">Wejdź</button>
+
+<script>
+function check() {
+  if(document.getElementById("pass").value === "W.GACEK.portfolio.password") {
+    window.location.href = "https://sites.google.com/view/portoflio-gacek";
+  } else {
+    alert("Złe hasło");
+  }
+}
+</script>
+
+</body>
+</html>
